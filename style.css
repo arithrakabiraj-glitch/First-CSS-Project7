@@ -32,20 +32,23 @@
 
 .herosection{
     width:100%;
-    height: 600px;
-    background-color: #EBCFAE;
+    height: 650px;
+    background-image:url("c.jpg");
+    /* background-color: #EBCFAE; */
     text-align: center;
     padding-top: 150px;
     padding-bottom: 20px;
-    color:#A63A1E;
+    color:#ffffff;
 }
 .herosection h5{
-    color: darkred;
-    padding-bottom: 20px;
+    color: rgb(255, 63, 63);
+    padding-bottom: 30px;
 }
+.herosection h1{padding-bottom: 65px;
 
+}
 .herosection p{
-    color: darkred;
+    padding-bottom: 60px;
 }
 
 
