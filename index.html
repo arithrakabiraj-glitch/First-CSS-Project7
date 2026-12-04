@@ -8,98 +8,127 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <img src="" alt="">
     <!-- Nav Bar for my LOGO and LINKS -->
      <header>
         <nav class="navbar">
-            <span class="label-logo">Hello, Guys Chai piloo ☕️</span>
-            <a href="about">ABOUT</a>
-            <a href="menu">MENU</a>
-            <a href="reviews">REVIEW</a>
-            <a href="contact">CONTACT</a>
+            <span class="label-logo" style="font-family: s'Courier New', Courier, monospace;">Hello, Guys Chai piloo ☕️</span>
+            <a href="#about">ABOUT</a>
+            <a href="#menu">MENU</a>
+            <a href="#reviews">REVIEW</a>
+            <a href="#contact">CONTACT</a>
         </nav>
     </header>
     <section class="herosection">
         <h5 style="font-size: 28px ";>Welcome to</h5>
-        <h1 style="font-size: 75px" ;>☕️B.Tech Chai Wala🛠️</h1>
+        <h1 style="font-size: 75px; font-family: 'Courier New', Courier, monospace;">☕️B.Tech Chai Wala🛠️</h1>
         <p style="font-size: 25px";>Garma Garm Chai Samose or Kachori lelo, Guys</p>
-        <a class="see-our-menu">SEE OUR MENU</a>
+        <a href="#menu" class="see-our-menu">SEE OUR MENU</a>
     </section>
-    <section class="about-us">
+    <section id="about" class="about-us">
         <h3 style="color:rgb(56, 19, 19);" >About Us</h3>
         <strong style="color: darkred;">_____________________</strong>
         <p><span>B.Tech Chai Wala is where coding meets conversations, deadlines meet relaxation, and friendships are brewed over steaming cups of chai.Whether you're debugging code, discussing startups, preparing for exams, or simply escaping lectures, we've got the perfect cup waiting for you.Because great innovations begin with great conversations.</span></p>
 
     </section>
-    <section class="menu-section">
-    <h2 class="menu-title">Our Menu</h2>
-
-    <div class="menu-grid">
-      <div class="menu-card">
-        <div class="icon-circle">☕</div>
-        <h3 class="item-name">Masala Chai</h3>
-        <p class="item-desc">Strong tea boiled with ginger, cardamom and fresh milk.</p>
-        <span class="price-badge">₹ 30</span>
-      </div>
-
-      <div class="menu-card">
-        <div class="icon-circle">🍵</div>
-        <h3 class="item-name">Filter Coffee</h3>
-        <p class="item-desc">South Indian style coffee, frothy and full of flavour.</p>
-        <span class="price-badge">₹ 40</span>
-      </div>
-
-      <div class="menu-card">
-        <div class="icon-circle">🥪</div>
-        <h3 class="item-name">Veg Sandwich</h3>
-        <p class="item-desc">Grilled bread with veggies, cheese and green chutney.</p>
-        <span class="price-badge">₹ 60</span>
-      </div>
-
-      <div class="menu-card">
-        <div class="icon-circle">🥟</div>
-        <h3 class="item-name">Samosa</h3>
-        <p class="item-desc">Crispy samosa filled with spicy potato masala.</p>
-        <span class="price-badge">₹ 20</span>
-      </div>
-
-      <div class="menu-card">
-        <div class="icon-circle">🍪</div>
-        <h3 class="item-name">Butter Cookies</h3>
-        <p class="item-desc">Soft homemade cookies. Perfect with a cup of chai.</p>
-        <span class="price-badge">₹ 25</span>
-      </div>
-      <div class="menu-card">
-        <div class="icon-circle">🍹</div>
-        <h3 class="item-name">Lemon Iced Tea</h3>
-        <p class="item-desc">Chilled tea with lemon and mint for hot summer days.</p>
-        <span class="price-badge">₹ 50</span>
-      </div>
-      <div class="menu-card">
-        <div class="icon-circle">🥪</div>
-        <h3 class="item-name">Sandwich</h3>
-        <p class="item-desc">Freshly grilled bread layered with crisp veggies and melted cheese</p>
-        <span class="price-badge">₹ 40</span>
-      </div>
-      <div class="menu-card">
-        <div class="icon-circle">🍆</div>
-        <h3 class="item-name">Baigan</h3>
-        <p class="item-desc">Smoky roasted eggplant cooked slowly with rich, aromatic Indian spices.</p>
-        <span class="price-badge">₹ 30</span>
-      </div><div class="menu-card">
-        <div class="icon-circle">🍗</div>
-        <h3 class="item-name">Chicken</h3>
-        <p class="item-desc">Tender,juicy chicken marinated and grilled to flavorful, smoky</p>
-        <span class="price-badge">₹ 120</span>
-      </div>
-
+    
     </div>
   </section>
+  <section id="menu" class="menu-section">
+    <h2 style="font-size: 22x;">Our Menu</h2>
+    <strong style="color: darkred;  font-size: 22px;">_____________________</strong>
+    <div class="menu-grid">
+        <div class="menu-box">
+            <div class="menu-box-icon" style="padding-top: 17px;"> 🍵</div>
+        
+            <h3 class="menu-box-label"> Filter Coffee</h3>
+            <p class="menu-box-description">South Indian style coffee, frothy and full of flavour.</p>
+            <button class="menu-box-button">₹ 40</button>
+        </div>
+        <div class="menu-box">
+            <div class="menu-box-icon " style="padding-top: 17px;"> 🥪</div>
+        
+            <h3 class="menu-box-label"> Veg Sandwich</h3>
+            <p class="menu-box-description">Grilled bread with veggies, cheese and green chutney.</p>
+            <button class="menu-box-button">₹ 60</button>
+        </div>
+        <div class="menu-box">
+            <div class="menu-box-icon " style="padding-top: 17px;"> 🥟</div>
+        
+            <h3 class="menu-box-label"> Samosa</h3>
+            <p class="menu-box-description">Crispy samosa filled with spicy potato masala.</p>
+            <button class="menu-box-button">₹ 60</button>
+        </div>
+    </div>
+    <div class="menu-grid">
+        <div class="menu-box">
+            <div class="menu-box-icon " style="padding-top: 17px;"> 🍪</div>
+        
+            <h3 class="menu-box-label"> Butter cookies</h3>
+            <p class="menu-box-description">Soft homemade cookies. Perfect with a cup of chai.</p>
+            <button class="menu-box-button">₹ 50</button>
+        </div>
+        <div class="menu-box">
+            <div class="menu-box-icon " style="padding-top: 17px;"> 🍆</div>
+        
+            <h3 class="menu-box-label"> Baigan</h3>
+            <p class="menu-box-description">Smoky roasted eggplant cooked slowly with rich.</p>
+            <button class="menu-box-button">₹ 70</button>
+        </div>
+        <div class="menu-box">
+            <div class="menu-box-icon " style="padding-top: 17px;"> 🍗</div>
+        
+            <h3 class="menu-box-label"> Chicken</h3>
+            <p class="menu-box-description">Tender,juicy chicken marinated and grilled to flavorful, smoky</p>
+            <button class="menu-box-button">₹ 120</button>
+        </div>
+    </div>
+    
+
+  </section>
+  <section id="reviews" class="review">
+    <h2>What People Say</h2>
+    <strong style="color: darkred;  font-size: 22px;">_____________________</strong>
+    <div class="review-list" aria-label="Customer reviews">
+      <article class="review-card">
+        <h3>Aarav Sharma ⭐⭐⭐⭐⭐</h3>
+        <p>Best place to escape assignment pressure! Great chai, amazing vibes and pocket-friendly prices.</p>
+      </article>
+      <article class="review-card">
+        <h3>Rohan Mehta ⭐⭐⭐⭐⭐</h3>
+        <p>Chai so good, even my 8 AM lectures feel worth attending!</p>
+      </article>
+      <article class="review-card">
+        <h3>Priya Verma ⭐⭐⭐⭐⭐</h3>
+        <p>More than just a chai spot. It's where friendships, ideas and memories are brewed.</p>
+      </article>
+      <article class="review-card">
+        <h3>Sneha Patel ⭐⭐⭐⭐⭐</h3>
+        <p>Perfect ambience, delicious snacks and the kind of chai that makes you come back every day.</p>
+      </article>
+      <article class="review-card">
+        <h3>Ananya Das ⭐⭐⭐⭐⭐</h3>
+        <p>Affordable, refreshing and full of positive energy. A must-visit for every chai lover!</p>
+    </article>
+    <article class="review-card">
+        <h3>Rahul Verma ⭐⭐⭐⭐⭐</h3>
+        <p>One cup turns into three, and one quick break turns into an unforgettable evening!</p>
+    </article>
+    <article class="review-card">
+        <h3>Ishita Roy ⭐⭐⭐⭐⭐</h3>
+        <p>Finally, a place that understands the struggles of engineering students. Chai is the real placement motivation!</p>
+    </article>
+    <article class="review-card">
+        <h3>Dev Malhotra ⭐⭐⭐⭐⭐</h3>
+        <p>Code. Chai. Repeat. This place perfectly describes the engineering lifestyle. Absolutely loved it!</p>
+    </article>
 
 
-    <!-- <section>
-        <span class=""></span>
-    </section> -->
+    </div>
+    </section>
+    <section class="offer">
+    <p style="padding-top: 40px; font-size:18px;">🎉Student Offer: Show your college ID and get 10% OFF on every order!</p>
+    </section>
+   
 
     
 </body>
