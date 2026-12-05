@@ -176,6 +176,7 @@
 .menu-box-button {
   transform: scale(0.95);
   background-color: #8b1e1e; /* Optional: slightly darker shade on hover */
+  font-size: 17px;
 }
 
 
@@ -234,7 +235,7 @@
   margin: 20px auto 0;
   padding: 20px 16px;
   overflow-y: auto;
-  text-align: left;
+  /* text-align: center; */
 }
 
 .review-card {
@@ -243,11 +244,13 @@
   background-color: #ffffff;
   border-left: 4px solid brown;
   border-radius: 8px;
+  /* text-align: center; */
 }
 
 .review-card h3 {
   margin-bottom: 8px;
   color: brown;
+
 }
 
 .offer{
@@ -257,4 +260,73 @@
   text-align: center;
   background-color: #fddd7c;
 
+}
+
+
+.sectionsection-light{
+  height: 300px;
+  padding-top: 20px;
+
+
+
+}
+
+
+
+.info-box {
+  display: inline-block;
+  vertical-align: top;
+  width: 28%;
+  height: 120px;
+  min-width: 220px;
+  margin: 1.9rem;
+  padding: 1.5rem;
+  border: 2px solid #3b2a20;
+  border-radius: 12px;
+  background-color:white;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Added hover state */
+.info-box:hover {
+  transform: scale(0.96);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.sectionsection-light h2 {
+  text-align: center;
+  margin-bottom: 20px; /* Controls the gap below "Visit Us" */
+}
+
+
+.info-title {
+  margin-top: 0;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  padding-bottom:8px ;
+}
+
+.closed {
+  color: #b3261e;
+  font-weight: bold;
+}
+.secret {
+  visibility: hidden;
+}
+#contact {
+    background-color: #f6e6d3;
+    padding: 30px;
+}
+.footer {
+    background-color: #3a2a1f;
+    padding: 10px;
+}
+#foot {
+    text-align: center;
+    color: #f5c16c;
 }
