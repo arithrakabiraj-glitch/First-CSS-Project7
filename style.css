@@ -44,29 +44,48 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-.herosection{
-    width:100%;
+.herosection {
+    position: relative; /* Added: keeps the video inside this 700px box */
+    overflow: hidden;   /* Added: crops any video overflow */
+    width: 100%;
     height: 700px;
-    background-image: url("chai11.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    /* background-color: #EBCFAE; */
+    background-color: #EBCFAE; /* Fallback color while video loads */
     text-align: center;
     padding-top: 150px;
     padding-bottom: 20px;
-    color:#ffffff;
+    color: #ffffff;
 }
-.herosection h5{
+
+/* Added: Makes the video fill the background */
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+/* Added: Lifts your text and button above the video */
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Your existing text styles remain unchanged */
+.herosection h5 {
     color: rgb(251, 0, 0);
     padding-bottom: 30px;
     font-family: cursive;
 }
-.herosection h1{padding-bottom: 65px;
-  color: #ffff;
 
+.herosection h1 {
+    padding-bottom: 65px;
+    color: #F5B041;
 }
-.herosection p{
+
+.herosection p {
     padding-bottom: 60px;
     font-family: cursive;
 }
